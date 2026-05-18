@@ -1,0 +1,39 @@
+# ------------------------------
+# Root-level ignores
+# ------------------------------
+
+# Node modules at root (if any)
+node_modules/
+
+# Environment files at root
+.env
+
+# ------------------------------
+# Client folder ignores
+# ------------------------------
+client/node_modules/
+client/.env
+
+# ------------------------------
+# Server folder ignores
+# ------------------------------
+server/node_modules/
+server/.env
+
+# ------------------------------
+# Optional / general ignores
+# ------------------------------
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+client/dist/
+client/build/
+server/dist/
